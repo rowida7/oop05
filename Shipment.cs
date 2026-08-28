@@ -9,9 +9,17 @@ namespace oop05
     internal class Shipment
     {
         #region Static Field
-        public static int TotalShipmentsCreated=0;
+        public static int TotalShipmentsCreated;
         #endregion
-        
+
+        #region Static Constructor
+        static Shipment()
+        {
+            TotalShipmentsCreated = 0;
+            Console.WriteLine("Shipment System Initialized");
+        }
+        #endregion
+
 
 
         #region Q4: Shipment 
@@ -61,9 +69,6 @@ namespace oop05
             return copy;
         }
         #endregion
-
-
-
 
 
 
