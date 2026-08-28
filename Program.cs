@@ -66,12 +66,24 @@ namespace oop05
             #endregion
 
             #region Main() Checklist
+            DeliveryAddress address = new DeliveryAddress("Cairo", "El-Tahrir", 39);
+            Shipment shipment = new Shipment("001", "Laptop", 200, 320, address);
+
             // Demonstrate reference assignment between two shipment variables.
+            Shipment copy = shipment;
             // Demonstrate that reference assignment does not create a new object.
+            Console.WriteLine($"is it the same object: {Object.ReferenceEquals(copy,shipment)}");
+
             // Create a Shallow Copy using MemberwiseClone().
+            Shipment shallow = shipment.ShallowCopy();
+            Console.WriteLine($"is it the same object: {Object.ReferenceEquals(shallow, shipment)}");
             // Demonstrate that the shallow copy shares the same DeliveryAddress.
+            Console.WriteLine($"ShallowCopy DeliveryAddress: {Object.ReferenceEquals(shallow.Destination, shipment.Destination)}");
+            
             // Create a Deep Copy.
+            Shipment deep = shipment.DeepCopy();
             // Demonstrate that the deep copy has an independent DeliveryAddress.
+            Console.WriteLine($"DeepCopy DeliveryAddress: {Object.ReferenceEquals(deep.Destination, shipment.Destination)}");
             // Add and demonstrate the static shipment counter.
             // Demonstrate the static constructor.
             // Call GetTotalShipmentsCreated().

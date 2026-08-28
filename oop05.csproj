@@ -8,8 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Include="..\oop03\DeliveryAddress.cs" Link="DeliveryAddress.cs" />
-    <Compile Include="..\oop03\Shipment.cs" Link="Shipment.cs" />
+    <Compile Include="..\oop05\Shipment.cs" Link="Shipment.cs" />
   </ItemGroup>
 
 </Project>
