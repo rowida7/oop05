@@ -8,6 +8,12 @@ namespace oop05
     //Convert Shipment into an Abstract Class
     internal class Shipment
     {
+        #region Static Field
+        public static int TotalShipmentsCreated=0;
+        #endregion
+        
+
+
         #region Q4: Shipment 
         private string? trackingCode;
         private string? description;
@@ -61,7 +67,10 @@ namespace oop05
 
 
 
-        public Shipment() { }
+        public Shipment() 
+        {
+            TotalShipmentsCreated++;
+        }
 
         #region first constructor overloading to Shipment
         public Shipment(string trackingCode)
@@ -72,6 +81,7 @@ namespace oop05
             Weight = 1;
             DeliveryFee = 50;
             Destination = new DeliveryAddress("Cairo", "Salah Salem", 55);
+            TotalShipmentsCreated++;
         }
         #endregion
 
@@ -86,6 +96,7 @@ namespace oop05
             Weight = weight;
             DeliveryFee = deliveryFree;
             Destination = destination;
+            TotalShipmentsCreated++;
         }
         #endregion
 

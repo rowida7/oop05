@@ -88,6 +88,7 @@ namespace oop05
             deep.Destination.City = "Alex";
             Console.WriteLine(shipment.Destination.GetFullAddress());
             Console.WriteLine(deep.Destination.GetFullAddress());
+
             // Add and demonstrate the static shipment counter.
             // Demonstrate the static constructor.
             // Call GetTotalShipmentsCreated().
