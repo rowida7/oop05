@@ -1,11 +1,12 @@
-﻿namespace oop05
+﻿using System.Reflection.Metadata;
+
+namespace oop05
 {
     internal class Program
     {
         static void Main(string[] args)
         {
             #region Theoretical Questions     
-            
             //Q1 Object Copying
             //a) What happens when you assign one object variable to another object variable?
             // it copies the reference, so both references point to the same object
@@ -47,7 +48,24 @@
 
             //d) What is a static class? Can you create an object from a static class?
             //static class is a class that have only static members and can't be instantiated 
+
+
+            //Q4 Extension Methods
+            //a) What is an Extension Method?
+            // it's a method that add methods/features to an existing type without editting the source
+
+            //b) What keyword must be used in the first parameter of an extension method?
+            // this
+
+            //c) Where must an extension method be declared?
+            // in a static class
+
+            //d) Can an extension method access private members of the class it extends?
+            // No it can't
             #endregion
-        }
+
+
+
+    }
     }
 }
