@@ -66,6 +66,10 @@ namespace oop05
             #endregion
 
             #region Main() Checklist
+
+
+            Console.WriteLine($"Total Shipments Created : {Shipment.GetTotalShipmentsCreated()}");
+
             DeliveryAddress address = new DeliveryAddress("Cairo", "El-Tahrir", 39);
             Shipment shipment = new Shipment("001", "Laptop", 200, 320, address);
 

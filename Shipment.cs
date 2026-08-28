@@ -9,7 +9,7 @@ namespace oop05
     internal class Shipment
     {
         #region Static Field
-        public static int TotalShipmentsCreated;
+        static int TotalShipmentsCreated;
         #endregion
 
         #region Static Constructor
@@ -20,27 +20,12 @@ namespace oop05
         }
         #endregion
 
-
-
-        #region Q4: Shipment 
-        private string? trackingCode;
-        private string? description;
-        private double weight;
-        private double deliveryFee;
-        private DeliveryAddress destination;
-
-        public string TrackingCode { get { return trackingCode; } }
-        public string Description { get { return description; } set { if (!string.IsNullOrWhiteSpace(value)) description = value; } }
-        public double Weight { get { return weight; } set { if (value > 0) weight = value; } }
-        public double DeliveryFee { get { return deliveryFee; } private set { if (value > 0) deliveryFee = value; } }
-
-        public DeliveryAddress Destination
+        #region Static Method
+        public static int GetTotalShipmentsCreated()
         {
-            get { return destination; }
-            set { destination = value; }
+            return TotalShipmentsCreated;
         }
-
-
+        #endregion
 
         #region Object Copying
         public Shipment CopyShipment()
@@ -63,8 +48,8 @@ namespace oop05
         public Shipment DeepCopy()
         {
             Shipment copy = ShallowCopy();
-            copy.Destination = Destination is null? new DeliveryAddress()
-                :new DeliveryAddress(Destination.City, Destination.Street, Destination.BuildingNumber);
+            copy.Destination = Destination is null ? new DeliveryAddress()
+                : new DeliveryAddress(Destination.City, Destination.Street, Destination.BuildingNumber);
 
             return copy;
         }
@@ -72,7 +57,7 @@ namespace oop05
 
 
 
-        public Shipment() 
+        public Shipment()
         {
             TotalShipmentsCreated++;
         }
@@ -107,15 +92,23 @@ namespace oop05
 
 
 
+        #region Q4: Shipment 
+        private string? trackingCode;
+        private string? description;
+        private double weight;
+        private double deliveryFee;
+        private DeliveryAddress? destination;
 
+        public string TrackingCode { get { return trackingCode; } }
+        public string Description { get { return description; } set { if (!string.IsNullOrWhiteSpace(value)) description = value; } }
+        public double Weight { get { return weight; } set { if (value > 0) weight = value; } }
+        public double DeliveryFee { get { return deliveryFee; } private set { if (value > 0) deliveryFee = value; } }
 
-
-
-
-
-
-
-
+        public DeliveryAddress Destination
+        {
+            get { return destination; }
+            set { destination = value; }
+        }
 
         #region part3
         //UpdateDeliveryFee(double newFee): updates the fee only when newFee is greater than 0.
