@@ -66,10 +66,14 @@ namespace oop05
             #endregion
 
             #region Main() Checklist
+            // Create and use DeliveryUtilities.
             DeliveryUtilities.PrintSeparator();
             DeliveryUtilities.PrintSystemTitle();
             DeliveryUtilities.PrintSeparator();
 
+            // Add and demonstrate the static shipment counter.
+            // Demonstrate the static constructor.
+            // Call GetTotalShipmentsCreated().
             Console.WriteLine($"Total Shipments Created : {Shipment.GetTotalShipmentsCreated()}");
 
             DeliveryAddress address = new DeliveryAddress("Cairo", "El-Tahrir", 39);
@@ -95,10 +99,7 @@ namespace oop05
             Console.WriteLine(shipment.Destination.GetFullAddress());
             Console.WriteLine(deep.Destination.GetFullAddress());
 
-            // Add and demonstrate the static shipment counter.
-            // Demonstrate the static constructor.
-            // Call GetTotalShipmentsCreated().
-            // Create and use DeliveryUtilities.
+           
             // Create and use ShipmentExtensions.
             // Demonstrate GetSummary().
             // Demonstrate IsDelivered().

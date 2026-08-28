@@ -90,7 +90,7 @@ namespace oop05
         }
         #endregion
 
-
+        public abstract string GetTrackingStatus();
 
         #region Q4: Shipment 
         private string? trackingCode;
