@@ -1,4 +1,5 @@
 ﻿using System.Reflection.Metadata;
+using System.Runtime.Intrinsics.X86;
 
 namespace oop05
 {
@@ -64,8 +65,22 @@ namespace oop05
             // No it can't
             #endregion
 
+            #region Main() Checklist
+            // Demonstrate reference assignment between two shipment variables.
+            // Demonstrate that reference assignment does not create a new object.
+            // Create a Shallow Copy using MemberwiseClone().
+            // Demonstrate that the shallow copy shares the same DeliveryAddress.
+            // Create a Deep Copy.
+            // Demonstrate that the deep copy has an independent DeliveryAddress.
+            // Add and demonstrate the static shipment counter.
+            // Demonstrate the static constructor.
+            // Call GetTotalShipmentsCreated().
+            // Create and use DeliveryUtilities.
+            // Create and use ShipmentExtensions.
+            // Demonstrate GetSummary().
+            // Demonstrate IsDelivered().
+            #endregion
 
-
-    }
+        }
     }
 }
