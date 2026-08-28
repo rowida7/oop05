@@ -66,7 +66,9 @@ namespace oop05
             #endregion
 
             #region Main() Checklist
-
+            DeliveryUtilities.PrintSeparator();
+            DeliveryUtilities.PrintSystemTitle();
+            DeliveryUtilities.PrintSeparator();
 
             Console.WriteLine($"Total Shipments Created : {Shipment.GetTotalShipmentsCreated()}");
 
