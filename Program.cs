@@ -4,7 +4,49 @@
     {
         static void Main(string[] args)
         {
-            
+            #region Theoretical Questions          
+            //Q1 Object Copying
+            //a) What happens when you assign one object variable to another object variable?
+            // it copies the reference, so both references point to the same object
+
+            //b) Does assigning one object to another create a new object? Explain.
+            // No, it only copies the reference that point to the object
+
+            //c) What is the difference between copying an object and copying its reference?
+            // coping an object means creating a new one, however cpoying the reference only copy the address to the same object
+
+            //Q2  Shallow Copy vs Deep Copy
+            //a) What is a Shallow Copy?
+            // create a new outer object (the refrence type members point to the same object)
+
+            //b) What is a Deep Copy?
+            // copy object data into totally new object with independent data
+
+            //c) What happens to reference-type members when a Shallow Copy is created?
+            // it's being shared between the objects
+
+            //d) What happens to reference-type members when a Deep Copy is created?
+            // create a new object of them so the copy have independent objects
+
+            //e) Give one situation where Deep Copy would be safer than Shallow Copy.
+
+
+            //Q3 Static Members
+            //a) What is a static field, and how is it different from an instance field ?
+            // static field belongs to the class itself, instance filed it's owned to the object/instance itself
+            // static members is being called by class name, instance field is being called by object name
+
+            //b) What is a static method? Can a static method directly access instance members?
+            // static method is shared to all class instanse, and it can't access the instance members
+
+            //c) What is a static constructor, and when is it executed ?
+            // it's a special type of constructor that CLR automatically call once per type before the first use of the class 
+            // it's always private and doesn't take parameters 
+            // it sets the static fileds to a default value
+
+            //d) What is a static class? Can you create an object from a static class?
+            //static class is a class that have only static members and can't be instantiated 
+            #endregion
         }
     }
 }
