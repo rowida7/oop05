@@ -84,6 +84,10 @@ namespace oop05
             Shipment deep = shipment.DeepCopy();
             // Demonstrate that the deep copy has an independent DeliveryAddress.
             Console.WriteLine($"DeepCopy DeliveryAddress: {Object.ReferenceEquals(deep.Destination, shipment.Destination)}");
+
+            deep.Destination.City = "Alex";
+            Console.WriteLine(shipment.Destination.GetFullAddress());
+            Console.WriteLine(deep.Destination.GetFullAddress());
             // Add and demonstrate the static shipment counter.
             // Demonstrate the static constructor.
             // Call GetTotalShipmentsCreated().
