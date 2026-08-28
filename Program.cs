@@ -99,10 +99,14 @@ namespace oop05
             Console.WriteLine(shipment.Destination.GetFullAddress());
             Console.WriteLine(deep.Destination.GetFullAddress());
 
-           
+
+            DeliveryUtilities.PrintSeparator();
             // Create and use ShipmentExtensions.
             // Demonstrate GetSummary().
+            Console.WriteLine(shipment.GetSummary());
+
             // Demonstrate IsDelivered().
+            Console.WriteLine(shipment.IsDelivered());
             #endregion
 
         }
